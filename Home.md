@@ -62,8 +62,6 @@ class AddressBook:
         return iter(self.records)
 
 
-# Przykład użycia:
-
 address_book = AddressBook()
 
 record1 = Record("John Doe", "123-456-7890", datetime(1990, 5, 20))
